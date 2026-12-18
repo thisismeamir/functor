@@ -1,0 +1,4 @@
+{ ... };
+{
+# Specific configurations for monoid;
+}
