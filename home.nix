@@ -5,7 +5,7 @@
 		./modules/shell
 		./modules/terminal
 		./modules/development
-    ./modules/desktop/
+    ./modules/desktop
 	];
 
 	home = {

@@ -9,7 +9,7 @@
     pkg-config
     clang-tools
     gdb
-
+    luarocks
     # Lightweight scripting & Nix tooling
     python3
     ruff
@@ -17,4 +17,3 @@
     gh
   ];
 }
-
