@@ -5,6 +5,7 @@
 		./modules/shell
 		./modules/terminal
 		./modules/development
+    ./modules/desktop/
 	];
 
 	home = {
@@ -16,7 +17,7 @@
 	functor.development.git = {
 	userName = "kid-a";
 	userEmail = "thisismeamir@outlook.com";
-	}; 
+	};
 	# Required for standalone Home Manager on non-NixOS Linux (Arch)
 	targets.genericLinux.enable = true;
 	# Let Home Manager install and manage itself
