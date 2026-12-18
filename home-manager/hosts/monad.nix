@@ -1,4 +1,4 @@
-{ ... };
+{ ... }
 {
 # Specific configs for monad;
 }
