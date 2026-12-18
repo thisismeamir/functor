@@ -42,7 +42,7 @@ in
       # Formatters expected by conform.nvim
       clang-tools # provides clang-format & clangd
       black
-      nodePackages.prettier
+      prettier
       stylua
       nixfmt
 
