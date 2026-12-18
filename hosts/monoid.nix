@@ -1,4 +1,6 @@
 { ... }:
+
 {
-# Specific configurations for monoid;
+  functor.shell.showBattery = false;
 }
+

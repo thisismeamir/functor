@@ -1,4 +1,5 @@
-{ ... }
+{ ... }:
+
 {
-# Specific configs for monad;
+	functor.shell.showBattery = true;
 }
