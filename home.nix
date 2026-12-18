@@ -3,6 +3,7 @@
 	imports = [
 		./modules/base
 		./modules/shell
+		./modules/terminal
 	];
 
 	home = {
