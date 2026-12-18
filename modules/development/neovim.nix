@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, lib, pkgs, ... }:
 
 let
   # Absolute path to your local functor checkout for writable out-of-store symlinks
@@ -51,8 +51,9 @@ in
     ];
   };
 
-  # Writable symlink so lazy-lock.json and Lua edits work without rebuilding HM
+  # Prevent programs.neovim from writing init.lua into our out-of-store symlink
+  xdg.configFile."nvim/init.lua".enable = lib.mkForce false;
+
   xdg.configFile."nvim".source =
     config.lib.file.mkOutOfStoreSymlink "${functorPath}/modules/development/nvim";
 }
-
