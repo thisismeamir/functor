@@ -4,6 +4,7 @@
   imports = [
     ./ii.nix
     ./custom-hypr.nix
+    ./packages.nix
   ];
 
   options.functor.desktop = {
